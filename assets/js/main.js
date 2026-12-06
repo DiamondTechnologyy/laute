@@ -32,6 +32,51 @@
     const chosen = button.dataset.filter;
     cards.forEach(card => { card.hidden = chosen !== 'todos' && card.dataset.category !== chosen; });
   }));
+
+  // Painel interativo da página inicial: Ensino, Pesquisa e Extensão.
+  const explorer = document.getElementById('laute-explorer');
+  if (explorer) {
+    const tabs = Array.from(explorer.querySelectorAll('[data-explorer-tab]'));
+    const panels = Array.from(explorer.querySelectorAll('[data-explorer-panel]'));
+    const counter = explorer.querySelector('#explorer-count');
+    const marks = Array.from(explorer.querySelectorAll('.explorer-progress i'));
+
+    function activatePillar(index, focusTab = false) {
+      if (!Number.isInteger(index) || index < 0 || index >= tabs.length) return;
+      const selected = tabs[index];
+      const key = selected.dataset.explorerTab;
+      explorer.dataset.active = key;
+      tabs.forEach((tab, i) => {
+        const active = i === index;
+        tab.classList.toggle('is-active', active);
+        tab.setAttribute('aria-selected', String(active));
+        tab.tabIndex = active ? 0 : -1;
+      });
+      panels.forEach(panel => {
+        panel.hidden = panel.dataset.explorerPanel !== key;
+      });
+      marks.forEach((mark, i) => mark.classList.toggle('is-active', i === index));
+      if (counter) counter.textContent = String(index + 1).padStart(2, '0') + ' / ' + String(tabs.length).padStart(2, '0');
+      if (focusTab) selected.focus();
+    }
+
+    tabs.forEach((tab, index) => {
+      tab.addEventListener('click', () => activatePillar(index));
+      tab.addEventListener('keydown', event => {
+        let next = null;
+        if (event.key === 'ArrowRight') next = (index + 1) % tabs.length;
+        else if (event.key === 'ArrowLeft') next = (index - 1 + tabs.length) % tabs.length;
+        else if (event.key === 'Home') next = 0;
+        else if (event.key === 'End') next = tabs.length - 1;
+        if (next !== null) {
+          event.preventDefault();
+          activatePillar(next, true);
+        }
+      });
+    });
+    activatePillar(0);
+  }
+
   const form = document.getElementById('contact-form');
   if (form) {
     const feedback = document.getElementById('form-feedback');
