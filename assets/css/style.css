@@ -23,3 +23,35 @@
 @media(max-width:740px){.container{width:calc(100% - 34px)}.section{padding:60px 0}.hero h1{font-size:clamp(2.75rem,10vw,4rem)}.hero-copy>p{font-size:15px}.hero-art{height:350px}.hero-crest-wrap{width:255px;height:255px}.hero-lower{font-size:8px;gap:9px}.stats-grid{grid-template-columns:repeat(2,1fr)}.stats-grid>div{border-bottom:1px solid #e8e3db}.two-col,.intro-grid,.about-main,.split-feature,.contrast-grid,.news-grid,.contact-grid{grid-template-columns:1fr;gap:30px}.pillars-grid,.leaders-grid,.values-grid,.activity-grid,.plan-preview,.agenda-list,.people-grid{grid-template-columns:1fr}.leader-card,.person-card{display:grid;grid-template-columns:110px 1fr}.leader-avatar,.person-monogram{min-height:145px}.heading-row{display:block}.heading-row>.link-arrow{margin-top:12px}.cta-inner{display:block;padding:55px 0}.cta-inner .button{margin-top:25px}.page-hero-inner{min-height:240px;padding:50px 0}.page-counter,.page-hero-art{display:none}.page-hero h1{font-size:clamp(2.7rem,11vw,3.8rem)}.supervisor-card{grid-template-columns:90px 1fr;gap:20px;padding:24px}.supervisor-monogram{width:82px;height:82px;font-size:30px}.supervisor-emblem{display:none}.agenda-item{grid-template-columns:60px 1fr}.agenda-status{grid-column:2;justify-self:start}.footer-top{grid-template-columns:1fr 1fr;gap:30px}.footer-brand{grid-column:1/-1}.footer-bottom{display:block}.footer-bottom p{margin:0 0 10px}.plan-preview-card{min-height:0}.vision-card{min-height:325px}.video-cover{height:320px}}
 @media(max-width:390px){.brand{min-width:0}.brand img{width:48px;height:48px}.brand-type strong{font-size:22px}.brand-type small{font-size:8px}.hero-art{height:320px}.hero-crest-wrap{width:235px;height:235px}.footer-top{grid-template-columns:1fr}.footer-brand{grid-column:auto}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.001ms!important;transition-duration:.001ms!important}}
+
+/* LAUTE V1.1 — Apoio institucional e formulário inspirado no I61 */
+.support-home-layout{display:grid;grid-template-columns:1.25fr .75fr;align-items:center;gap:60px}
+.support-home-layout h2{margin:12px 0 20px;font-size:clamp(1.75rem,3vw,2.8rem)}
+.support-home-layout p{color:#607080;max-width:660px;margin:0 0 24px}
+.support-home-badge{background:#fffaf1;border:1px solid #e4d8bc;padding:32px;border-radius:12px;display:flex;flex-direction:column;gap:12px}
+.support-home-icon{color:var(--red);font-size:54px;line-height:1}
+.support-home-badge strong{color:var(--navy);font-size:17px}
+.support-home-badge span:last-child{font-size:13px;color:#607080}
+.form-grid-laute{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 16px}
+.form-grid-laute .full{grid-column:1/-1}
+.form-field input:focus,.form-field select:focus,.form-field textarea:focus{outline:2px solid #c49a4a;outline-offset:2px}
+.laute-form-privacy{font-size:12px!important;color:#657789!important;margin:6px 0 14px}
+.laute-donation-grid{display:grid;grid-template-columns:minmax(280px,.92fr) minmax(0,1.08fr);gap:26px;align-items:start}
+.donation-primary-card,.donation-help-card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:34px;box-shadow:0 10px 35px #10283c0c}
+.donation-primary-card h3,.donation-help-card h3{font-size:clamp(1.5rem,2.3vw,2rem);margin:13px 0}
+.donation-primary-card p,.donation-help-card p{color:#607183;font-size:14px}
+.donation-status{display:inline-flex;padding:8px 13px;background:#fff1de;color:#795321;border-radius:50px;font-size:12px;font-weight:800}
+.pix-placeholder{margin:23px auto 19px;min-height:240px;max-width:340px;padding:25px;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:9px;border:2px dashed #c9ced2;border-radius:13px;color:#748594;background:#f6f8f9;text-align:center}
+.pix-placeholder strong{color:var(--navy);font-size:18px}.pix-placeholder small{font-size:12px;max-width:210px}
+.donation-disclaimer{border-top:1px solid var(--line);padding-top:16px;font-size:12px!important}
+.donation-support-side{display:flex;flex-direction:column;gap:18px}
+.donation-contact-qr{display:block;width:max-content;margin:18px auto 8px;background:#fff;padding:9px;border:1px solid var(--line);border-radius:9px}
+.donation-contact-qr img{display:block;width:210px;height:210px}
+.donation-qr-caption{text-align:center;font-size:12px!important;margin-bottom:16px}
+.donation-help-card .button{display:flex;justify-content:center;align-items:center;width:100%;gap:8px}
+.donation-support-list{display:grid;grid-template-columns:1fr;gap:12px}
+.donation-support-list article{background:#faf8f3;border:1px solid #f0e8db;padding:18px 23px;border-radius:9px}
+.donation-support-list strong{color:var(--navy);font-size:14px}
+.donation-support-list p{color:#657889;font-size:12px;margin:7px 0 0}
+@media(max-width:900px){.support-home-layout{grid-template-columns:1fr;gap:28px}.laute-donation-grid{grid-template-columns:1fr}}
+@media(max-width:600px){.form-grid-laute{grid-template-columns:1fr}.form-grid-laute .full{grid-column:auto}.donation-primary-card,.donation-help-card{padding:23px}}
