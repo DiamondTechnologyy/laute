@@ -55,3 +55,10 @@
 .donation-support-list p{color:#657889;font-size:12px;margin:7px 0 0}
 @media(max-width:900px){.support-home-layout{grid-template-columns:1fr;gap:28px}.laute-donation-grid{grid-template-columns:1fr}}
 @media(max-width:600px){.form-grid-laute{grid-template-columns:1fr}.form-grid-laute .full{grid-column:auto}.donation-primary-card,.donation-help-card{padding:23px}}
+
+/* Fotos oficiais fornecidas pela diretoria: Janaina e Mariana. */
+.leader-photo,.person-photo{display:block;padding:0;background:#e9eef2;overflow:hidden}
+.leader-photo img,.person-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 31%;aspect-ratio:4/3}
+.leader-photo{height:186px;min-height:186px}
+.person-photo{height:176px;min-height:176px}
+@media(max-width:740px){.leader-photo,.person-photo{height:155px;min-height:155px}.leader-photo img,.person-photo img{aspect-ratio:auto}}
