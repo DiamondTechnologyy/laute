@@ -35,21 +35,27 @@
   const form = document.getElementById('contact-form');
   if (form) {
     const feedback = document.getElementById('form-feedback');
+    const assuntoField = form.querySelector('#assunto');
+    if (assuntoField && new URLSearchParams(location.search).get('assunto') === 'doacao') assuntoField.value = 'Apoio e doações';
     form.addEventListener('submit', e => {
       e.preventDefault();
       if (!form.reportValidity()) return;
       const nome = form.querySelector('#nome').value.trim();
       const email = form.querySelector('#email').value.trim();
-      const assunto = form.querySelector('#assunto').value;
+      const telefone = form.querySelector('#telefone').value.trim();
+      const assunto = assuntoField.value;
       const mensagem = form.querySelector('#mensagem').value.trim();
-      if (!nome || !mensagem) {
-        if (feedback) feedback.textContent = 'Preencha o nome e sua mensagem.';
+      if (!nome || !email || !assunto || !mensagem) {
+        if (feedback) feedback.textContent = 'Preencha os campos obrigatórios.';
         return;
       }
-      const body = 'Olá, equipe LAUTE!\n\n' + mensagem + '\n\nNome: ' + nome + '\nE-mail para resposta: ' + email;
+      const body = 'Olá, diretoria da LAUTE!\n\n' + mensagem +
+       '\n\n---\nNome: ' + nome + '\nE-mail: ' + email +
+       (telefone ? '\nTelefone: ' + telefone : '') +
+       '\nAssunto: ' + assunto;
       const url = 'mailto:laute.anhanguera@gmail.com?subject=' +
         encodeURIComponent('[Site LAUTE] ' + assunto) + '&body=' + encodeURIComponent(body);
-      if (feedback) feedback.textContent = 'Seu aplicativo de e-mail será aberto para concluir o envio. Nenhum dado foi enviado diretamente pelo site.';
+      if (feedback) feedback.textContent = 'Abrindo seu aplicativo de e-mail. Confirme o envio na mensagem preparada; nenhuma mensagem foi enviada automaticamente pelo site.';
       window.location.href = url;
     });
   }
