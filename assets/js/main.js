@@ -81,7 +81,7 @@
   if (form) {
     const feedback = document.getElementById('form-feedback');
     const assuntoField = form.querySelector('#assunto');
-    if (assuntoField && new URLSearchParams(location.search).get('assunto') === 'doacao') assuntoField.value = 'Apoio e doações';
+    if (assuntoField && new URLSearchParams(location.search).get('assunto') === 'patrocinio') assuntoField.value = 'Patrocínio e divulgação';
     form.addEventListener('submit', e => {
       e.preventDefault();
       if (!form.reportValidity()) return;
