@@ -193,3 +193,44 @@ html,body{max-width:100%;overflow-x:clip}
 @media(max-width:800px){.sponsor-invite-inner{align-items:flex-start;flex-direction:column;gap:24px;padding-block:36px}.sponsor-invite-cta{white-space:normal;text-align:center}.sponsor-marquee-track{animation-duration:28s}}
 @media(max-width:480px){.sponsor-marquee-line{font-size:17px;gap:14px;padding:14px 18px 14px 0}.sponsor-invite-inner{padding-block:32px}.sponsor-invite-cta{width:100%}}
 @media(prefers-reduced-motion:reduce){.sponsor-marquee-track{animation:none}.sponsor-marquee-group:nth-child(2){display:none}.sponsor-marquee{mask-image:none}}
+
+
+/* LAUTE — refinamento para tablets (retrato/paisagem) e celulares */
+.sponsor-invite,.sponsor-marquee,.sponsor-invite-inner,.sponsor-invite-message{max-width:100%;min-width:0}
+.sponsor-invite-message h2,.sponsor-invite-message p,.sponsor-invite-message small{overflow-wrap:break-word}
+.sponsor-marquee-track{will-change:transform}
+.sponsor-marquee{ -webkit-mask-image:linear-gradient(90deg,transparent,#000 3%,#000 97%,transparent);mask-image:linear-gradient(90deg,transparent,#000 3%,#000 97%,transparent)}
+@media (min-width:741px) and (max-width:1200px){
+ .sponsor-invite-inner{
+   display:grid;
+   grid-template-columns:minmax(0,1fr);
+   justify-items:center;
+   align-items:center;
+   gap:23px;
+   width:min(760px,calc(100% - 56px));
+   padding-top:36px;
+   padding-bottom:39px;
+   text-align:center;
+ }
+ .sponsor-invite-message{width:100%;max-width:680px}
+ .sponsor-invite-message h2{font-size:clamp(24px,3vw,31px);line-height:1.22;margin:11px auto}
+ .sponsor-invite-message p{font-size:14px;line-height:1.6;max-width:640px;margin:0 auto 12px}
+ .sponsor-invite-message small{max-width:610px;margin:auto;font-size:11px}
+ .sponsor-invite-cta{display:inline-flex;justify-self:center;min-width:260px;max-width:100%;white-space:normal}
+ .sponsor-marquee-line{font-size:clamp(17px,2vw,22px);gap:16px;padding:13px 18px 13px 0}
+ .sponsor-marquee-track{animation-duration:37s}
+}
+@media (max-width:740px){
+ .sponsor-invite-inner{width:calc(100% - 36px);padding:29px 0 32px;gap:19px;align-items:stretch;text-align:center}
+ .sponsor-invite-message{width:100%}
+ .sponsor-invite-message h2{font-size:clamp(22px,6vw,29px);margin:11px auto}
+ .sponsor-invite-message p{font-size:13px;line-height:1.6}
+ .sponsor-invite-message small{font-size:10px;line-height:1.5}
+ .sponsor-invite-cta{width:100%;max-width:420px;margin-inline:auto;min-height:50px;padding:12px 16px}
+ .sponsor-marquee-line{font-size:clamp(15px,4.4vw,18px);gap:12px;padding:12px 15px 12px 0}
+ .sponsor-marquee-track{animation-duration:33s}
+}
+@media (prefers-reduced-motion:reduce){
+ .sponsor-marquee{ -webkit-mask-image:none;mask-image:none}
+ .sponsor-marquee-track{will-change:auto}
+}
