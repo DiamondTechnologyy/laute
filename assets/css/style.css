@@ -171,3 +171,25 @@ html,body{max-width:100%;overflow-x:clip}
 .explorer-ecg-track{stroke:#ef425442}
 .explorer-ecg-wave{stroke:#ff3b4b;filter:drop-shadow(0 0 5px #f4435488)}
 .person-photo--victor img{object-fit:contain;object-position:center;background:#091d3d}
+
+
+/* LAUTE — banner animado de patrocínio */
+.sponsor-invite{position:relative;isolation:isolate;overflow:hidden;background:#081e35;color:#f7f8fb;border-top:1px solid #d3a75a45;border-bottom:1px solid #d3a75a3d}
+.sponsor-invite::before{content:"";pointer-events:none;position:absolute;inset:0;background:radial-gradient(circle at 82% 68%,#9b28402d,transparent 44%);z-index:-1}
+.sponsor-marquee{overflow:hidden;background:#a81f32;border-block:1px solid #e7c37a7f;user-select:none;mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent)}
+.sponsor-marquee-track{display:flex;align-items:center;width:max-content;animation:laute-sponsor-scroll 34s linear infinite}
+.sponsor-marquee-group{display:flex;align-items:center;flex:none}
+.sponsor-marquee-line{display:inline-flex;align-items:center;gap:22px;white-space:nowrap;padding:15px 19px 15px 0;font-family:Montserrat,sans-serif;font-size:clamp(16px,2.35vw,26px);font-weight:900;line-height:1.3;letter-spacing:.025em;color:#fff}
+.sponsor-marquee-spark{font-size:clamp(13px,2vw,20px);font-weight:500;color:#f8d082}
+@keyframes laute-sponsor-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.sponsor-marquee:hover .sponsor-marquee-track{animation-play-state:paused}
+.sponsor-invite-inner{display:flex;align-items:center;justify-content:space-between;gap:36px;padding-top:44px;padding-bottom:46px}
+.sponsor-invite-message{min-width:0;max-width:760px}
+.sponsor-invite-message h2{font-family:Montserrat,sans-serif;font-size:clamp(22px,3vw,36px);font-weight:800;line-height:1.24;letter-spacing:-.025em;color:#fff;margin:12px 0}
+.sponsor-invite-message p{font-size:14px;line-height:1.75;color:#d1dbe5;margin:0 0 13px}
+.sponsor-invite-message small{display:block;font-size:11px;line-height:1.6;color:#b5c2ce}
+.sponsor-invite-cta{white-space:nowrap;flex-shrink:0;display:inline-flex;align-items:center;justify-content:center;gap:10px}
+.sponsor-invite-cta:focus-visible{outline:3px solid #fff;outline-offset:4px}
+@media(max-width:800px){.sponsor-invite-inner{align-items:flex-start;flex-direction:column;gap:24px;padding-block:36px}.sponsor-invite-cta{white-space:normal;text-align:center}.sponsor-marquee-track{animation-duration:28s}}
+@media(max-width:480px){.sponsor-marquee-line{font-size:17px;gap:14px;padding:14px 18px 14px 0}.sponsor-invite-inner{padding-block:32px}.sponsor-invite-cta{width:100%}}
+@media(prefers-reduced-motion:reduce){.sponsor-marquee-track{animation:none}.sponsor-marquee-group:nth-child(2){display:none}.sponsor-marquee{mask-image:none}}
