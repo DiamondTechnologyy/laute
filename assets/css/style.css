@@ -171,3 +171,14 @@ html,body{max-width:100%;overflow-x:clip}
 .explorer-ecg-track{stroke:#ef425442}
 .explorer-ecg-wave{stroke:#ff3b4b;filter:drop-shadow(0 0 5px #f4435488)}
 .person-photo--victor img{object-fit:contain;object-position:center;background:#091d3d}
+
+
+/* Marca da instituição de origem ao final da página inicial. */
+.anhanguera-section{background:linear-gradient(180deg,#fff 0%,#f7f4ee 100%);padding:60px 0 66px;border-top:1px solid #e9e5da}
+.anhanguera-affiliation{max-width:700px;margin:0 auto;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;text-align:center}
+.anhanguera-eyebrow{font:800 11px Montserrat,sans-serif;letter-spacing:.13em;color:#7a6d61;margin-bottom:22px}
+.anhanguera-logo{display:block;width:min(360px,83vw);max-width:100%;height:auto;object-fit:contain;background:#fff}
+.anhanguera-affiliation h2{margin:15px 0 3px;font:800 clamp(19px,2.4vw,25px) Montserrat,sans-serif;color:#0b273f;line-height:1.25}
+.anhanguera-affiliation>p{margin:3px 0 0;color:#5c6975;font-size:13px}
+.anhanguera-status{display:block;margin-top:19px;color:#687783;font-size:12px;line-height:1.6}
+@media(max-width:600px){.anhanguera-section{padding:40px 0 45px}.anhanguera-eyebrow{font-size:9px;line-height:1.5;margin-bottom:16px}.anhanguera-logo{width:min(305px,82vw)}.anhanguera-affiliation h2{font-size:19px}.anhanguera-status{max-width:320px;font-size:11px}}
