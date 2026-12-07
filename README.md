@@ -20,7 +20,7 @@ Em **Settings > Pages**, definir **Source: GitHub Actions**. O endereço previst
 Versão inicial para revisão. A liga e sua vinculação institucional estão em análise. Não anunciar aprovação, inscrições ou eventos ainda não confirmados. Documentos, marcas e certificados dependem das autorizações cabíveis.
 
 ## Contatos
-laute.anhanguera@gmail.com • https://www.instagram.com/laute_oficial/
+diretoria.laute@gmail.com • https://www.instagram.com/laute_oficial/
 
 ## Base
 Inspirado na organização institucional do Instituto 61, sem alterar o repositório de origem.
