@@ -166,3 +166,8 @@ html,body{max-width:100%;overflow-x:clip}
 @media(max-width:740px){.laute-explorer{max-width:100%;padding:22px;border-radius:14px}.explorer-tabs{gap:7px}.explorer-tab{min-height:64px}.explorer-content{min-height:210px}.explorer-pulse{height:88px}.contrast-section .contrast-grid>div:first-child h2{font-size:clamp(2rem,8.5vw,2.8rem)}}
 @media(max-width:390px){.laute-explorer{padding:16px}.explorer-header p{font-size:13px}.explorer-tab{font-size:11px;padding:8px 2px}.explorer-tab svg{width:20px;height:20px}.explorer-content{min-height:230px}.explorer-footer{font-size:9px}}
 @media(prefers-reduced-motion:reduce){.explorer-ecg-wave{animation:none;stroke-dashoffset:0}.explorer-panel{animation:none}.explorer-progress i,.explorer-tab{transition:none}}
+
+/* Identidade LAUTE: traçado vermelho fixo, P-QRS-T ilustrativo */
+.explorer-ecg-track{stroke:#ef425442}
+.explorer-ecg-wave{stroke:#ff3b4b;filter:drop-shadow(0 0 5px #f4435488)}
+.person-photo--victor img{object-fit:contain;object-position:center;background:#091d3d}
