@@ -98,7 +98,7 @@
        '\n\n---\nNome: ' + nome + '\nE-mail: ' + email +
        (telefone ? '\nTelefone: ' + telefone : '') +
        '\nAssunto: ' + assunto;
-      const url = 'mailto:laute.anhanguera@gmail.com?subject=' +
+      const url = 'mailto:diretoria.laute@gmail.com?subject=' +
         encodeURIComponent('[Site LAUTE] ' + assunto) + '&body=' + encodeURIComponent(body);
       if (feedback) feedback.textContent = 'Abrindo seu aplicativo de e-mail. Confirme o envio na mensagem preparada; nenhuma mensagem foi enviada automaticamente pelo site.';
       window.location.href = url;
