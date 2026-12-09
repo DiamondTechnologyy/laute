@@ -351,3 +351,22 @@ html,body{max-width:100%;overflow-x:clip}
   .ligante-member-photo{height:310px}
   .ligantes-home-gallery .ligante-member-photo{height:280px}
 }
+
+
+/* LAUTE | Vídeo educativo SAMU 192 (16:9) */
+.samu-video-section{background:linear-gradient(130deg,#f2f7fb 0%,#fff 57%,#f6f8fb 100%);border-top:1px solid #e2eaf1;border-bottom:1px solid #e0e8ef}
+.samu-video-grid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);align-items:center;gap:clamp(30px,4vw,58px)}
+.samu-video-copy{min-width:0}
+.samu-video-copy h2{font-size:clamp(29px,3.3vw,43px);line-height:1.22;margin-bottom:22px}
+.samu-video-copy>p{font-size:15px;line-height:1.8;color:#56697c}
+.samu-video-tags{display:flex;flex-wrap:wrap;gap:8px;margin:21px 0 23px}
+.samu-video-tags span{background:#e5edf3;color:#193852;border:1px solid #d8e3ed;border-radius:6px;font-size:11px;font-weight:800;padding:9px 12px}
+.samu-video-copy .samu-video-note{border-left:3px solid #b32a3a;padding-left:16px;margin-bottom:12px;font-size:13px}
+.samu-video-copy .samu-video-sources{font-size:11px;color:#748291;line-height:1.7;margin-bottom:5px}
+.samu-video-sources a{color:#a91e2d;text-decoration:underline;text-underline-offset:2px}
+.samu-video-player-wrap{min-width:0;overflow:hidden;background:#061a31;border-radius:14px;border:1px solid #d2a65b;box-shadow:0 22px 45px #081b3026}
+.samu-video-player-wrap video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#061a31}
+.samu-video-footer{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;color:#c7d7e6;padding:12px 16px;font-size:11px;line-height:1.4}
+.samu-video-footer strong{color:#ecc478;font-weight:900;letter-spacing:.06em}
+@media(max-width:980px){.samu-video-grid{grid-template-columns:minmax(0,1fr);gap:26px}.samu-video-player-wrap{width:100%;max-width:800px;margin:0 auto}.samu-video-copy>p{font-size:14px}}
+@media(max-width:740px){.samu-video-copy h2{font-size:clamp(26px,7vw,34px)}.samu-video-grid{gap:20px}.samu-video-footer{font-size:10px}.samu-video-tags span{font-size:10px}}
